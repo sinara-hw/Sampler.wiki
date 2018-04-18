@@ -81,23 +81,6 @@ Gain | Small-signal BW (kHz)
   - G=10, 2Vpp=-1.2dBFS: 212kHz
   - G=1, 10Vpp=-8.1dBFS: 214kHz
 
-## Large-signal settling time
-
-- This measurement is still "to do"; we didn't end up measuring the settling time, as we didn't have a sufficiently fast-settling voltage source to hand.
-- Apply 1kHz, 50% duty-cycle square-wave to input
-- Measure settling time as a function of input signal level
-
-### G=1
-Input level | to 0.1% (us) | to 1 LSB (us)
----|---|---
-22mVpp | ? | ?
-220mVpp | |
-2.2mVpp | | 
-10Vpp | | 
-
-### G=1000
-...
-
 ## Noise floor
 
 - Sample rate for this measurement was 200kHz, measurement bin width was 3Hz (65k samples)
