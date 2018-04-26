@@ -9,7 +9,6 @@ Previous board relases and related discussions are [here](https://github.com/m-l
 # Overview
 
 - **Current hardware revision**: v1.1 (first prototype), v2.0 forthcoming
-- **Cost**: €500 (estimate)
 - **Width**: 4HP
 - **Channel count**: 8
 - **Resolution**: 16-bit
