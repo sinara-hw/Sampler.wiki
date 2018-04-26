@@ -9,7 +9,7 @@ Previous board relases and related discussions are [here](https://github.com/m-l
 # Overview
 
 - **Current hardware revision**: v1.1 (first prototype), v2.0 forthcoming
-- **Width**: 4HP
+- **Width**: 8HP
 - **Channel count**: 8
 - **Resolution**: 16-bit
 - **Sample-rate**: up to 1.5MSMs (per channel in *basic* mode, or simultaneously on all channels in *fast* mode)
