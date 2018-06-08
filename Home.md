@@ -8,7 +8,7 @@ Previous board relases and related discussions are [here](https://github.com/m-l
 
 # Overview
 
-- **Current hardware revision**: v1.1 (first prototype), v2.0 forthcoming
+- **Current hardware revision**: v2.1, v2.2 forthcoming
 - **Width**: 8HP
 - **Channel count**: 8
 - **Resolution**: 16-bit
