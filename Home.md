@@ -25,11 +25,11 @@ Previous board relases and related discussions are [here](https://github.com/m-l
 
 # Modes of operation
 
-Sampler can be operated either in *basic* mode as a standard SPI EEM using a single [EEM connector](EEM#eem-connectors) (EEM0), or in *fast* mode via a source-synchronous LVDS interface and 2 [EEM connectors](EEM#eem-connectors) (EEM0-EEM1).
+Sampler can be operated either in *basic* mode as a standard SPI EEM using a single [EEM connector](https://github.com/sinara-hw/meta/wiki/EEM#eem-connectors) (EEM0), or in *fast* mode via a source-synchronous LVDS interface and 2 [EEM connectors](https://github.com/sinara-hw/meta/wiki/EEM#eem-connectors) (EEM0-EEM1).
 
 In *basic* mode, the channels must be read out sequentially, in increasing order. The maximum SPI clock is limited by the round-trip delay in the cabling used to connect Sampler to the master. With a 20 MHz SPI read clock (25ns round trip plus setup), we get one sample one each channel per 6.9us (30ns tCONVH + 450ns tCONV + 8 channels * 16 bits * 50ns).
 
-*Fast* mode allows all ADC channels to be read out simultaneously at 1.5MSPs via a source-synchronous interface. This is used in the Kasli-Sampler-Urukul "[NU](https://github.com/m-labs/nu-servo)" laser intensity servo.
+*Fast* mode allows all ADC channels to be read out simultaneously at 1.5MSPs via a source-synchronous interface. This is used in the Kasli-Sampler-Urukul "[SU](https://github.com/m-labs/artiq/tree/master/artiq/gateware/suservo)" laser intensity servo.
 
 EEM connector usage:
 
@@ -166,4 +166,3 @@ Input level | Second harmonic | Third harmonic
 0.1Vpp (-48dBFs) | -51dBc | 
 1Vpp (-28dBFs) | -69dBc | 
 10Vpp (-8dBFs) | -58.8dBc |
-
