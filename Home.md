@@ -1,18 +1,16 @@
 Sampler is an 8-channel, 16-bit ADC EEM with an update rate of up to 1.5MSPS (all channels simultaneously). It has low-noise differential front end with a digitally programmable gain, providing full-scale input ranges between +-10mV (G=1000) and +-10V (G=1).
 
-Previous board relases and related discussions are [here](https://github.com/m-labs/sinara/wiki/Sampler)
-
 ![Sampler v2.0 top](https://raw.githubusercontent.com/wiki/m-labs/sinara/images/Sampler_v2.0_top_small.jpg)
-
-**Note that this page describes the forthcoming Sampler v2.0, rather than the current (soon-to-be-obsolete) v1.1.**
 
 # Overview
 
-- **Current hardware revision**: v2.1, v2.2 forthcoming
+- **Current hardware revision**: v2.2
 - **Width**: 8HP
 - **Channel count**: 8
 - **Resolution**: 16-bit
-- **Sample-rate**: up to 1.5MSMs (per channel in *basic* mode, or simultaneously on all channels in *fast* mode)
+- **Sample rate**: up to 1.5 MHz
+- **Sustained aggregate data rate in single-EEM mode (8 channel readout)**: ~700 kHz
+- **Sustained per-channel data rate in dual-EEM mode (SU-Servo)**: ~1 MHz
 - **Bandwidth**: 200kHz -6dB bandwidth for G={1, 10, 100}, 90kHz for G=1000
 - **Input ranges**: +-10V (G=1), +-1V (G=10), +-100mV (G=100), +-10mV (G=1000)
 - **DC input impedance**:
@@ -20,16 +18,16 @@ Previous board relases and related discussions are [here](https://github.com/m-l
   - Termination on: signal 50Ohm terminated to PCB ground, input ground shorted to PCB ground
 - **ADC**: [LTC2320-16](http://cds.linear.com/docs/en/datasheet/232016fb.pdf)
 - **PGIA**: [AD8253](http://www.analog.com/media/en/technical-documentation/data-sheets/AD8253.pdf)
-- **EEM connectors**: power and digital communication supplied by a 1 EEM connector in *basic* mode or 2 EEM connectors in *fast* mode.
+- **EEM connectors**: power and digital communication supplied by one or two EEM connectors.
 - **Power consumption**: ?
 
 # Modes of operation
 
 Sampler can be operated either in *basic* mode as a standard SPI EEM using a single [EEM connector](https://github.com/sinara-hw/meta/wiki/EEM#eem-connectors) (EEM0), or in *fast* mode via a source-synchronous LVDS interface and 2 [EEM connectors](https://github.com/sinara-hw/meta/wiki/EEM#eem-connectors) (EEM0-EEM1).
 
-In *basic* mode, the channels must be read out sequentially, in increasing order. The maximum SPI clock is limited by the round-trip delay in the cabling used to connect Sampler to the master. With a 20 MHz SPI read clock (25ns round trip plus setup), we get one sample one each channel per 6.9us (30ns tCONVH + 450ns tCONV + 8 channels * 16 bits * 50ns).
+In *basic* mode, the channels must be read out sequentially, in decreasing order. The maximum SPI clock is limited by the round-trip delay in the cabling used to connect Sampler to the master. With a 20 MHz SPI read clock (25ns round trip plus setup), we get one sample one each channel per 6.9us (30ns tCONVH + 450ns tCONV + 8 channels * 16 bits * 50ns).
 
-*Fast* mode allows all ADC channels to be read out simultaneously at 1.5MSPs via a source-synchronous interface. This is used in the Kasli-Sampler-Urukul "[SU](https://github.com/m-labs/artiq/tree/master/artiq/gateware/suservo)" laser intensity servo.
+*Fast* mode allows all ADC channels to be read out simultaneously at 1.5 MHz via a source-synchronous interface. This is implemented (~ 1 MHz on each channel for all channels) in the Kasli-Sampler-Urukul "[SU](https://github.com/m-labs/artiq/tree/master/artiq/gateware/suservo)" laser intensity servo.
 
 EEM connector usage:
 
