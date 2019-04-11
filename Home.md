@@ -11,6 +11,7 @@ Sampler is an 8-channel, 16-bit ADC EEM with an update rate of up to 1.5MSPS (al
 - **Sample rate**: up to 1.5 MHz
 - **Sustained aggregate data rate in single-EEM mode (8 channel readout)**: ~700 kHz
 - **Sustained per-channel data rate in dual-EEM mode (SU-Servo)**: ~1 MHz
+- Note that the bandwidth specifications on this page are for the hardware only; ARTIQ kernel and RTIO overhead often make the effective sample rate lower.
 - **Bandwidth**: 200kHz -6dB bandwidth for G={1, 10, 100}, 90kHz for G=1000
 - **Input ranges**: +-10V (G=1), +-1V (G=10), +-100mV (G=100), +-10mV (G=1000)
 - **DC input impedance**:
