@@ -17,7 +17,7 @@ Sampler is an 8-channel, 16-bit ADC EEM with an update rate of up to 1.5MSPS (al
 - **DC input impedance**:
   - Termination off: 100k from input signal and ground connections to PCB ground
   - Termination on: signal 50Ohm terminated to PCB ground, input ground shorted to PCB ground
-- **ADC**: [LTC2320-16](http://cds.linear.com/docs/en/datasheet/232016fb.pdf)
+- **ADC**: [LTC2320-16](https://www.analog.com/media/en/technical-documentation/data-sheets/232016fb.pdf)
 - **PGIA**: [AD8253](http://www.analog.com/media/en/technical-documentation/data-sheets/AD8253.pdf)
 - **EEM connectors**: power and digital communication supplied by one or two EEM connectors.
 - **Power consumption**: ?
