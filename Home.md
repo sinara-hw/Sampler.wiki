@@ -35,15 +35,16 @@ EEM connector usage:
 Pin | EEM0 | EEM1 (*fast* mode only)
 --- | ---|---
 0 | ADC-SCK | ADC-CLKOUT
-1 | NC | ADC-SDOB
-2 | ADC-SDOA | ADC-SDOC
-3 | ADC-CNV | ADC-SDOD
-4 | PGIA-SCK | NC 
+1 | ADC-SDOA | ADC-SDOA
+2 | ADC-SDR | ADC-SDOB
+3 | ADC-CNV | ADC-SDOC
+4 | PGIA-SCK | ADC-SDOD 
 5 | PGIA-MOSI | NC
 6 | PGIA-MISO | NC
 7 | PGIA-CS | NC
 
 "PGIA" refers to the front-end programmable-gain instrumentation amplifiers, which are controlled over SPI via a shift register.
+Note that the LVDS line driver for `PGIA-MISO` is not populated by default (`IC19`).
 
 #  Tests and characterisation
 
