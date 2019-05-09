@@ -44,7 +44,7 @@ Pin | EEM0 | EEM1 (*fast* mode only)
 7 | PGIA-CS | NC
 
 "PGIA" refers to the front-end programmable-gain instrumentation amplifiers, which are controlled over SPI via a shift register.
-Note that the LVDS line driver for `PGIA-MISO` is not populated by default (`IC19`).
+Note that on hardware v2.2 the LVDS line driver for `PGIA-MISO` (`IC19`) is not populated by default.
 
 #  Tests and characterisation
 
