@@ -169,3 +169,8 @@ Input level | Second harmonic | Third harmonic
 0.1Vpp (-48dBFs) | -51dBc | 
 1Vpp (-28dBFs) | -69dBc | 
 10Vpp (-8dBFs) | -58.8dBc |
+
+
+## MCX connector option
+
+If MCX connectors are preferred over BNC then the [MCX_BNC_adapter](https://github.com/sinara-hw/MCX_BNC_adapter/wiki) adaptor can be used.  This can be installed during manufacture or the conversion can be done by the user.  The MCX connectors allow use of a 4HP panel instead of the 8HP required for BNCs.
